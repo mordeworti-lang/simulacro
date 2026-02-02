@@ -1,0 +1,78 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@test.com",
+      "password": "123456",
+      "role": "admin",
+      "name": "Karthi Madesh",
+      "avatar": "https://i.pravatar.cc/150?img=12"
+    },
+    {
+      "id": 2,
+      "email": "visitor@test.com",
+      "password": "123456",
+      "role": "visitor",
+      "name": "John Visitor",
+      "avatar": "https://i.pravatar.cc/150?img=33"
+    },
+    {
+      "name": "jhon",
+      "email": "sergio@gmail.com",
+      "password": "sergio123",
+      "role": "visitor",
+      "avatar": "https://i.pravatar.cc/150?img=51",
+      "id": 3
+    }
+  ],
+  "students": [
+    {
+      "name": "sergio",
+      "email": "sergio@gmail.com",
+      "phone": "2335563300",
+      "enrollNumber": "3000",
+      "dateOfAdmission": "30-Jan, 2026",
+      "avatar": "https://i.pravatar.cc/150?img=20",
+      "id": 1
+    }
+  ],
+  "payments": [],
+  "events": [
+    {
+      "id": 2,
+      "name": "Sports Day",
+      "description": "Inter-department sports competition",
+      "date": "22-March, 2024",
+      "location": "Sports Complex",
+      "capacity": 300,
+      "registered": 169
+    },
+    {
+      "id": 3,
+      "name": "Cultural Night",
+      "description": "Evening of music, dance, and drama performances",
+      "date": "30-March, 2024",
+      "location": "Open Air Theater",
+      "capacity": 400,
+      "registered": 400
+    },
+    {
+      "name": "cazar",
+      "description": "lo mejor para una pareja de Dios",
+      "date": "21-Jan, 2026",
+      "location": "ipuc aranjuez",
+      "capacity": 200,
+      "registered": 21,
+      "id": 4
+    },
+    {
+      "name": "comer",
+      "description": "comer comeerrrrrrrrrrr",
+      "date": "30-Jan, 2026",
+      "location": "boomeran",
+      "capacity": 12,
+      "registered": 0,
+      "id": 5
+    }
+  ]
+}
